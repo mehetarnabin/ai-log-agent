@@ -1,0 +1,9 @@
+{
+    "timestamp": "20260211_082453",
+    "file": "D:\\xampp\\htdocs\\ai-log-agent\\test_script.py",
+    "line": 13,
+    "error_log": "  File \"D:\\xampp\\htdocs\\ai-log-agent\\test_script.py\", line 13, in <module>\n",
+    "ai_response": {
+        "raw_response": "Error from Ollama: {'error': 'model requires more system memory (4.7 GiB) than is available (3.8 GiB)'}"
+    }
+}

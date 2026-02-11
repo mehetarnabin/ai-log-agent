@@ -1,0 +1,8 @@
+2026-02-11 08:54:56,824 - INFO - Detected Error in d:/xampp/htdocs/ai-log-agent/test_script.py at line 9
+2026-02-11 08:54:56,826 - INFO - Source context retrieved. Asking AI...
+2026-02-11 08:55:13,283 - INFO - AI response length: 435
+2026-02-11 08:55:13,291 - INFO - Remediation report saved to reports/remediation_20260211_085513_test_script_py.json
+2026-02-11 08:55:13,292 - INFO - Detected Error in d:/xampp/htdocs/ai-log-agent/test_error.php at line 8
+2026-02-11 08:55:13,294 - INFO - Source context retrieved. Asking AI...
+2026-02-11 08:55:23,925 - INFO - AI response length: 609
+2026-02-11 08:55:23,931 - INFO - Remediation report saved to reports/remediation_20260211_085523_test_error_php.json
